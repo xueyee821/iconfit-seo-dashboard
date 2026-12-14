@@ -1,0 +1,382 @@
+{
+  "generated_at": "2026-12-14T15:16:16.978022Z",
+  "site": "https://iconfit.asia",
+  "period_days": 90,
+  "scores": {
+    "overall": 58,
+    "technical": 70,
+    "content": 58,
+    "on_page": 55,
+    "schema": 42,
+    "performance": 50,
+    "ai": 53,
+    "images": 75
+  },
+  "gsc": {
+    "total_clicks": 69,
+    "total_impressions": 75070,
+    "avg_ctr": 0.09,
+    "avg_position": 8.2,
+    "top_queries": [
+      {
+        "query": "iconfit",
+        "clicks": 7,
+        "impressions": 253,
+        "ctr": 2.77,
+        "position": 15.6
+      },
+      {
+        "query": "gym setia alam",
+        "clicks": 3,
+        "impressions": 413,
+        "ctr": 0.73,
+        "position": 16.5
+      },
+      {
+        "query": "aerobics near me",
+        "clicks": 1,
+        "impressions": 2,
+        "ctr": 50.0,
+        "position": 9
+      },
+      {
+        "query": "crossfit vs zumba",
+        "clicks": 1,
+        "impressions": 1555,
+        "ctr": 0.06,
+        "position": 5.7
+      },
+      {
+        "query": "fit metrics subang",
+        "clicks": 1,
+        "impressions": 1,
+        "ctr": 100,
+        "position": 4
+      },
+      {
+        "query": "fitness setia alam",
+        "clicks": 1,
+        "impressions": 179,
+        "ctr": 0.56,
+        "position": 28.2
+      },
+      {
+        "query": "gym at setia alam",
+        "clicks": 1,
+        "impressions": 139,
+        "ctr": 0.72,
+        "position": 28
+      },
+      {
+        "query": "gym membership malaysia",
+        "clicks": 1,
+        "impressions": 27,
+        "ctr": 3.7,
+        "position": 19.3
+      },
+      {
+        "query": "malaysia gym membership price",
+        "clicks": 1,
+        "impressions": 8,
+        "ctr": 12.5,
+        "position": 8.8
+      },
+      {
+        "query": "zumba near me",
+        "clicks": 1,
+        "impressions": 3,
+        "ctr": 33.33,
+        "position": 8.3
+      },
+      {
+        "query": "1 hour of zumba burns how many calories",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 3
+      },
+      {
+        "query": "1 one fitness setia alam",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 3
+      },
+      {
+        "query": "1 year gym membership cost",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 9
+      },
+      {
+        "query": "10 min zumba calories",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 3
+      },
+      {
+        "query": "20 min zumba calories burned",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 3
+      },
+      {
+        "query": "24/7 gym near me",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 6
+      },
+      {
+        "query": "3 month gym membership near me",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 2
+      },
+      {
+        "query": "aerobics",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 5
+      },
+      {
+        "query": "aerobics classes near me",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 8
+      },
+      {
+        "query": "after workout tiredness",
+        "clicks": 0,
+        "impressions": 1,
+        "ctr": 0,
+        "position": 21
+      }
+    ],
+    "top_pages": [
+      {
+        "page": "/",
+        "clicks": 31,
+        "impressions": 4623,
+        "position": 16.3
+      },
+      {
+        "page": "/gym-membership-cost-im-malaysia-2026-price-guide/",
+        "clicks": 17,
+        "impressions": 2430,
+        "position": 9.6
+      },
+      {
+        "page": "/zh/gym-membership-cost-im-malaysia-2026-price-guide/",
+        "clicks": 5,
+        "impressions": 591,
+        "position": 6.5
+      },
+      {
+        "page": "/shadow-boxing-class/",
+        "clicks": 4,
+        "impressions": 167,
+        "position": 24.2
+      },
+      {
+        "page": "/why-do-beginners-feel-so-tired-after-working-out/",
+        "clicks": 3,
+        "impressions": 329,
+        "position": 22.1
+      },
+      {
+        "page": "/free-pass/",
+        "clicks": 2,
+        "impressions": 736,
+        "position": 33.1
+      },
+      {
+        "page": "/zumba-classes-vs-dance-fitness-which-is-better-for-women/",
+        "clicks": 2,
+        "impressions": 35859,
+        "position": 7.6
+      },
+      {
+        "page": "/zumba-vs-everything-the-ultimate-comparison-guide-2/",
+        "clicks": 2,
+        "impressions": 19503,
+        "position": 5.5
+      },
+      {
+        "page": "/fitness-classes/",
+        "clicks": 1,
+        "impressions": 942,
+        "position": 43.6
+      },
+      {
+        "page": "/how-to-choose-a-gym-or-fitness-club-in-setia-alam-2/",
+        "clicks": 1,
+        "impressions": 13,
+        "position": 8.8
+      }
+    ],
+    "countries": [
+      {
+        "country": "MYS",
+        "clicks": 54
+      },
+      {
+        "country": "BGD",
+        "clicks": 3
+      },
+      {
+        "country": "GBR",
+        "clicks": 3
+      },
+      {
+        "country": "USA",
+        "clicks": 3
+      },
+      {
+        "country": "AUS",
+        "clicks": 2
+      }
+    ],
+    "devices": [
+      {
+        "device": "MOBILE",
+        "clicks": 48,
+        "impressions": 5120
+      },
+      {
+        "device": "DESKTOP",
+        "clicks": 20,
+        "impressions": 69870
+      },
+      {
+        "device": "TABLET",
+        "clicks": 1,
+        "impressions": 80
+      }
+    ]
+  },
+  "ga4": {
+    "total_sessions": 656,
+    "channels": [
+      {
+        "channel": "Direct",
+        "sessions": 550,
+        "users": 548,
+        "bounce": 90.0,
+        "duration": 3
+      },
+      {
+        "channel": "Organic Search",
+        "sessions": 82,
+        "users": 72,
+        "bounce": 30.5,
+        "duration": 87
+      },
+      {
+        "channel": "Referral",
+        "sessions": 14,
+        "users": 5,
+        "bounce": 35.7,
+        "duration": 504
+      },
+      {
+        "channel": "AI Assistant",
+        "sessions": 9,
+        "users": 9,
+        "bounce": 44.4,
+        "duration": 58
+      },
+      {
+        "channel": "Unassigned",
+        "sessions": 1,
+        "users": 1,
+        "bounce": 100.0,
+        "duration": 0
+      }
+    ],
+    "top_pages": [
+      {
+        "page": "/",
+        "sessions": 219,
+        "bounce": 71.7,
+        "duration": 15
+      },
+      {
+        "page": "/gym-membership-cost-im-malaysia-2026-price-guide/",
+        "sessions": 36,
+        "bounce": 58.3,
+        "duration": 32
+      },
+      {
+        "page": "/zh/sitemap/",
+        "sessions": 19,
+        "bounce": 89.5,
+        "duration": 3
+      },
+      {
+        "page": "/zh/how-to-start-working-out-even-you-never-been-to-a-gym/",
+        "sessions": 16,
+        "bounce": 100.0,
+        "duration": 1
+      },
+      {
+        "page": "/free-pass/",
+        "sessions": 15,
+        "bounce": 20.0,
+        "duration": 134
+      },
+      {
+        "page": "/why-do-beginners-feel-so-tired-after-working-out/",
+        "sessions": 14,
+        "bounce": 78.6,
+        "duration": 27
+      },
+      {
+        "page": "/zh/4-week-beginner-strength-plan-you-can-actually-stick-to/",
+        "sessions": 14,
+        "bounce": 92.9,
+        "duration": 3
+      },
+      {
+        "page": "/zumba-classes-vs-dance-fitness-which-is-better-for-women/",
+        "sessions": 13,
+        "bounce": 84.6,
+        "duration": 7
+      },
+      {
+        "page": "/zumbatoning-class/",
+        "sessions": 13,
+        "bounce": 23.1,
+        "duration": 29
+      },
+      {
+        "page": "/zh/",
+        "sessions": 12,
+        "bounce": 91.7,
+        "duration": 1
+      }
+    ]
+  },
+  "technical": {
+    "has_hsts": false,
+    "has_xframe": true,
+    "has_xcontent": true,
+    "has_csp": true,
+    "has_permissions": true,
+    "security_headers": 4,
+    "rest_api_exposed": false,
+    "rest_api_users": 0,
+    "has_llms_txt": true,
+    "gptbot_allowed": true,
+    "claudebot_allowed": false,
+    "wp_version_exposed": false,
+    "wp_version": "",
+    "xmlrpc_advertised": false
+  }
+}
